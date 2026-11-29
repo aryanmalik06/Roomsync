@@ -1,0 +1,8 @@
+{
+  "name": "RoomSync",
+  "description": "Find Your Space. Match Your Lifestyle. Lifestyle-based roommate matching and flat-sharing platform for students and working professionals across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
